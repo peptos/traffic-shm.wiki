@@ -23,7 +23,8 @@
 
   ![Page Alignment](https://github.com/peptos/traffic-shm/raw/master/image/alignment.png "Page Alignment")
 
-  &emsp;&emsp;因此，考虑到不同操作系统及处理器架构，内存映射文件的大小及mmap()映射的内存空间大小均需要按页大小进行对齐。
+  &emsp;&emsp;因此，考虑到不同操作系统及处理器架构，内存映射文件的大小及mmap()映射的内存空间
+  &emsp;&emsp;大小均需要按页大小进行对齐。
 
   * **数据类型对齐**
   简单来讲，数据类型对齐需要满足以下条件：数据所在的内存虚拟地址要能被这个数据的长度所整除。数据域单个数据块以4字节进行对齐。
